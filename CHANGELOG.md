@@ -6,6 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Regra no `PADROES.md`: imagem publicada é recortada na área do widget, sem dado pessoal e sem metadados, com registro no corpo do PR.
+- Regra no `PADROES.md`: regra nova diz como o cumprimento é conferido e onde fica registrado (por exemplo, uma linha no corpo do PR).
+
 ## [0.1.1] · Prints do widget - 2026-12-21
 
 ### Adicionado

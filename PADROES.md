@@ -18,6 +18,8 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 - `widget.js` e `widget.json` mudam juntos quando hosts ou atualizações mudam.
 - Afirmação no README, ou em outro documento, sobre o que o widget mostra é conferida contra o `widget.js`, por família: pequena, média, grande, extra grande, extra larga e Tela Bloqueada (circular, retangular e em linha).
 - PR que afirma comportamento do widget ou usa termo do glossário passa pelo agente `revisor-de-codigo` antes de abrir, mesmo sendo só documentação. O PR registra isso numa linha do corpo: "Revisado pelo `revisor-de-codigo`".
+- Imagem publicada no repositório é recortada na área do widget (do fundo da tela só pode sobrar o que aparece nos cantos arredondados), sem operadora, notificações, alarme ou outro dado pessoal, e sai sem metadados: só ficam os blocos técnicos de imagem e cor do PNG (`IHDR`, `IDAT`, `IEND`, `iCCP`, `cICP`, `pHYs`, `gAMA`, `cHRM` e `iDOT`), sem `tEXt`, `zTXt`, `iTXt` (inclusive XMP), `eXIf` nem `tIME`. O PR registra isso numa linha do corpo: "Imagens recortadas e sem metadados ou dado pessoal".
+- Regra nova diz como o cumprimento é conferido e onde fica registrado, por exemplo uma linha no corpo do PR; o `revisor-de-codigo` confere isso no PR que a cria. As regras anteriores a esta ficam como estão.
 
 ## Portas sem volta
 
