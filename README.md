@@ -27,7 +27,9 @@ Tela Bloqueada, nas versões retangular (à esquerda) e circular (à direita):
 
 ![Tela Bloqueada: o retangular mostra PRs, issues e commits, e o circular mostra o número de pull requests](documentacoes/imagens/widget-tela-bloqueada.png)
 
-Os prints do iPad ainda não estão aqui (tarefa #9).
+Tela de Início, no iPad, na versão extra larga:
+
+![Widget na versão extra larga, no iPad: à esquerda o total de contribuições e, embaixo, dois anéis de porcentagem de PRs e issues fechados; no alto, ao centro, o sol com os planetas em órbita; à direita uma linha por tipo, com abertos e fechados](documentacoes/imagens/widget-ipad-extra-larga.png)
 
 ## Como usar
 
