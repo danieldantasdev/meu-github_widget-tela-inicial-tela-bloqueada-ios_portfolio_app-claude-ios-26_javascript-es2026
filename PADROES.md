@@ -21,6 +21,15 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 - Imagem publicada no repositório é recortada na área do widget (do fundo da tela só pode sobrar o que aparece nos cantos arredondados), sem operadora, notificações, alarme ou outro dado pessoal, e sai sem metadados: só ficam os blocos técnicos de imagem e cor do PNG (`IHDR`, `IDAT`, `IEND`, `iCCP`, `cICP`, `pHYs`, `gAMA`, `cHRM` e `iDOT`), sem `tEXt`, `zTXt`, `iTXt` (inclusive XMP), `eXIf` nem `tIME`. O PR registra isso numa linha do corpo: "Imagens recortadas e sem metadados ou dado pessoal".
 - Regra nova diz como o cumprimento é conferido e onde fica registrado, por exemplo uma linha no corpo do PR; o `revisor-de-codigo` confere isso no PR que a cria. As regras anteriores a esta ficam como estão.
 
+## Diagramas
+
+| Regra | Como conferir |
+| --- | --- |
+| O diagrama de arquitetura é Mermaid, em arquivo `.md` de `documentacoes/diagramas/<tipo>/`; só as pastas de tipo ficam ali (`contexto`, `conteineres`, `processos`, `sequencias`, `estados`, `dados`, `linhas-do-tempo`) | `ls documentacoes/diagramas` |
+| Cada arquivo traz o título, a pergunta que o diagrama responde, o bloco Mermaid, a legenda e a linha "Última conferência: AAAA-MM-DD"; os rótulos seguem o glossário e ficam em português | A skill `documentacao-criar-diagramas` cria no formato; o `revisor-de-codigo` confere o diff |
+| Todo diagrama está na tabela do `README.md` de `documentacoes/diagramas/`, por assunto | O `revisor-de-codigo` |
+| Mudou a arquitetura ou o processo que um diagrama mostra: o mesmo PR atualiza o diagrama e a data | O item "Diagramas conferidos" do corpo do PR |
+
 ## Portas sem volta
 
 Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório: publicar uma versão (tag e release).
