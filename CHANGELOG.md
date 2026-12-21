@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.3] · Diagramas do widget - 2026-12-21
+
+### Adicionado
+
+- Pasta `documentacoes/diagramas/` com o índice e a seção "Diagramas" no `PADROES.md`.
+- Diagramas de contexto, de sequência (carga dos dados) e de estados do widget.
+
 ## [0.1.2] · Roadmap em dia - 2026-12-21
 
 ### Adicionado
