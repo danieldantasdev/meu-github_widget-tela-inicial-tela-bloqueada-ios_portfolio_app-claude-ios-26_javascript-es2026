@@ -6,9 +6,9 @@ O sol dourado leva um símbolo de branch, e cada tipo é um planeta: rosa para p
 
 ## O que ele mostra
 
-- Pull requests e issues, com abertos e fechados e dois anéis de porcentagem fechada.
+- Pull requests e issues, com abertos e fechados. Nas versões extra larga e extra grande (iPad), dois anéis mostram a porcentagem fechada.
 - Commits e repositórios públicos (inclui forks).
-- Versões para Tela de Início, Tela Bloqueada (circular, retangular e em linha) e iPad (extra larga).
+- Versões para a Tela de Início (pequena, média, grande e extra grande), a Tela Bloqueada (circular, retangular e em linha) e o iPad (extra larga).
 - Dados atualizados a cada cerca de 1 hora.
 
 ## Como usar
@@ -23,7 +23,7 @@ O código usa funções do app Claude (`VStack`, `HStack`, `Text`, `Icon`, `Gaug
 
 - Usa a API pública de busca do GitHub (`api.github.com`), sem login e sem token: só dados públicos.
 - Sem discussions, repositórios privados e conquistas do perfil, porque a API pública não oferece esses dados.
-- O logo do GitHub é marca registrada; por isso o widget usa um símbolo genérico de branch.
+- A marca do GitHub é registrada; por isso o widget usa um símbolo genérico de branch.
 
 ## Fluxo de trabalho
 

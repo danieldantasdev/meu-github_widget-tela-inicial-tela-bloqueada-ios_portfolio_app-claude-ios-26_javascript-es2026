@@ -14,6 +14,7 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 - Nenhum token, senha ou chave no código: o widget usa só a API pública do GitHub.
 - O usuário fica na constante `USER`, no topo do `widget.js`.
 - Nenhuma marca registrada no widget: o símbolo é o genérico de branch, não o logo do GitHub.
+- O widget é "testado" no app Claude, nas famílias que a mudança toca; aqui só se confere sintaxe e texto.
 - `widget.js` e `widget.json` mudam juntos quando hosts ou atualizações mudam.
 
 ## Portas sem volta
