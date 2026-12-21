@@ -6,10 +6,28 @@ O sol dourado leva um símbolo de branch, e cada tipo é um planeta: rosa para p
 
 ## O que ele mostra
 
-- Pull requests e issues, com abertos e fechados. Nas versões extra larga e extra grande (iPad), dois anéis mostram a porcentagem fechada.
+- Pull requests e issues, com abertos e fechados. Nas versões extra larga e extra grande, dois anéis mostram a porcentagem fechada.
 - Commits e repositórios públicos (inclui forks).
 - Versões para a Tela de Início (pequena, média, grande e extra grande), a Tela Bloqueada (circular, retangular e em linha) e o iPad (extra larga).
 - Dados atualizados a cada cerca de 1 hora.
+
+## Como fica
+
+Tela de Início, no iPhone:
+
+![Widget pequeno: pull requests em destaque, com issues, commits e repositórios embaixo e o sol com o símbolo de branch ao lado](documentacoes/imagens/widget-inicio-pequeno.png)
+
+![Widget médio: PRs, issues, commits e repositórios em quatro números, com o sol e os planetas em órbita à direita](documentacoes/imagens/widget-inicio-medio.png)
+
+![Widget grande: total de contribuições no topo e uma linha por tipo, com abertos e fechados](documentacoes/imagens/widget-inicio-grande.png)
+
+![Widget extra grande: as mesmas linhas do grande e, embaixo, dois anéis de porcentagem de PRs e issues fechados](documentacoes/imagens/widget-inicio-extra-grande.png)
+
+Tela Bloqueada, nas versões retangular (à esquerda) e circular (à direita):
+
+![Tela Bloqueada: o retangular mostra PRs, issues e commits, e o circular mostra o número de pull requests](documentacoes/imagens/widget-tela-bloqueada.png)
+
+Os prints do iPad ainda não estão aqui (tarefa #9).
 
 ## Como usar
 

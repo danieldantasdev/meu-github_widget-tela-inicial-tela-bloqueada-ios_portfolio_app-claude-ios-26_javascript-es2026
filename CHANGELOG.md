@@ -6,6 +6,15 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Prints do widget no README (Tela de Início no iPhone e Tela Bloqueada), em `documentacoes/imagens/`.
+- Termos "extra grande" e "extra larga" no glossário.
+
+### Corrigido
+
+- README deixa de dizer que os anéis de porcentagem são só do iPad.
+
 ## [0.1.0] · Estrutura inicial - 2026-12-21
 
 ### Adicionado

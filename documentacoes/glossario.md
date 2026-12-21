@@ -9,3 +9,5 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sol | O círculo dourado central, com o símbolo de branch | Logo, logo do GitHub |
 | Contribuições | A soma de pull requests, issues e commits públicos do usuário | Atividade, estatísticas |
 | Órbita | O anel desenhado ao redor do sol, por onde um planeta se move | Trilha, círculo |
+| Extra grande | A versão da Tela de Início da família `extraLarge` do `widget.js`, a que traz os dois anéis de porcentagem | Maior, gigante |
+| Extra larga | A versão da Tela de Início da família `extraWide` do `widget.js`, pensada para o iPad | Larga, panorâmica |
