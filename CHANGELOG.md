@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.2] · Roadmap em dia - 2026-12-21
+
 ### Adicionado
 
 - Regra no `PADROES.md`: imagem publicada é recortada na área do widget, sem dado pessoal e sem metadados, com registro no corpo do PR.
