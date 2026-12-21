@@ -4,7 +4,7 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.2.0 · Dados autenticados: privados, discussions e conquistas lidos de um `stats.json` público gerado por um GitHub Action (spec na tarefa #4).
+- Nada em andamento.
 
 ## Próximo
 
@@ -19,3 +19,4 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 - Rodar o widget fora do app Claude (Node ou navegador).
 - Usar o logo do GitHub, que é marca registrada.
 - Guardar token ou senha no código.
+- Mostrar repositórios privados, discussions e conquistas do perfil: a API pública do GitHub não os traz, e a ideia de um `stats.json` gerado por um GitHub Action foi encerrada sem fazer (tarefa #4).
