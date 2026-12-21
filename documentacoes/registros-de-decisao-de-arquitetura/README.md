@@ -12,4 +12,6 @@ Um ADR registra uma decisão que vale por muito tempo: por que foi tomada, que o
 
 | Número | Título | Situação |
 | --- | --- | --- |
-| — | — | — |
+| — | ADR001 fica reservado ao ADR que adota o kit do repositório central (tarefa #153 do central) | — |
+| [ADR002](ADR002-simbolo-de-branch-no-lugar-do-logo.md) | Símbolo de branch no lugar do logo do GitHub | Aceito |
+| [ADR003](ADR003-so-a-api-publica-do-github.md) | Só a API pública do GitHub, sem token | Aceito |
