@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.1] · Prints do widget - 2026-12-21
+
 ### Adicionado
 
 - Prints do widget no README (Tela de Início no iPhone e Tela Bloqueada), em `documentacoes/imagens/`.

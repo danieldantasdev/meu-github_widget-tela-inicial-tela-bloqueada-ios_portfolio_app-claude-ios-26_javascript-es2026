@@ -4,11 +4,11 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.1.1 · Prints do widget: prints do widget no README.
+- v0.2.0 · Dados autenticados: privados, discussions e conquistas lidos de um `stats.json` público gerado por um GitHub Action (spec na tarefa #4).
 
 ## Próximo
 
-- v0.2.0 · Dados autenticados: privados, discussions e conquistas lidos de um `stats.json` público gerado por um GitHub Action (spec na tarefa #4).
+- Nada além disso por enquanto.
 
 ## Depois
 
