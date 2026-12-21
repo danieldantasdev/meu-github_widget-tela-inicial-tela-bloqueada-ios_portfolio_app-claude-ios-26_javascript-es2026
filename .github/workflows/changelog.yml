@@ -1,0 +1,16 @@
+# Confere que o PR registra a mudança no CHANGELOG.md (seção "Não lançado").
+# Para mudanças só internas, sem efeito para quem usa, aplique o rótulo "sem changelog".
+# O conteúdo fica no repositório central e chega aqui pela tag v2: uma correção feita lá vale
+# para este repositório quando a tag é movida, sem editar este arquivo.
+name: changelog
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+jobs:
+  changelog:
+    uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-changelog.yml@v2

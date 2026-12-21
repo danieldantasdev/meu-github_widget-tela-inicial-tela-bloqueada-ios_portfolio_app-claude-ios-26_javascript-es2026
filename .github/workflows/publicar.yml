@@ -1,0 +1,20 @@
+# Publica a versão depois de cada merge na main (CD): quando o CHANGELOG.md tem uma versão
+# fechada sem tag, cria a tag vX.Y.Z, o release com as notas da versão e fecha a milestone.
+# O conteúdo fica no repositório central e chega aqui pela tag v2.
+name: publicar
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-publicar.yml@v2

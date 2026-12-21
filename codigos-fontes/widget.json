@@ -1,0 +1,33 @@
+{
+ "skill": "e448275f.343a3bcb",
+ "harness": "1.1",
+ "name": "Meu GitHub",
+ "prompt": "Widget da Tela de Início que mostra a quantidade de pull requests feitos, issues feitas, commits e repositórios públicos do usuário GitHub danieldantasdev, com cara de galáxia: um sistema de órbitas em que cada tipo é um planeta e os planetas andam ao longo do dia (as discussions e os repositórios privados foram pedidos, mas o GitHub só os conta com login; o logo do GitHub foi pedido e trocado por um símbolo de branch). As conquistas do perfil foram pedidas e tiradas por enquanto (o GitHub não tem API para elas)",
+ "look": {
+  "level": 4,
+  "style": "Orbits",
+  "idea": "Quantos PRs, issues, commits e repos você tem",
+  "hero": "Os números ao lado de um sol com quatro planetas, um por tipo",
+  "archetype": "number",
+  "palette": "azul-marinho do espaço, sol dourado, planetas rosa, branco, lilás e dourado",
+  "type": "default"
+ },
+ "hosts": [
+  "api.github.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 240
+  }
+ ]
+}
