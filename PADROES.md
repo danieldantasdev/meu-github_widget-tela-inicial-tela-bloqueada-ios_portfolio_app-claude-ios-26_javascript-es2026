@@ -16,6 +16,8 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 - Nenhuma marca registrada no widget: o símbolo é o genérico de branch, não o logo do GitHub.
 - O widget é "testado" no app Claude, nas famílias que a mudança toca; aqui só se confere sintaxe e texto.
 - `widget.js` e `widget.json` mudam juntos quando hosts ou atualizações mudam.
+- Afirmação no README, ou em outro documento, sobre o que o widget mostra é conferida contra o `widget.js`, por família: pequena, média, grande, extra grande, extra larga e Tela Bloqueada (circular, retangular e em linha).
+- PR que afirma comportamento do widget ou usa termo do glossário passa pelo agente `revisor-de-codigo` antes de abrir, mesmo sendo só documentação. O PR registra isso numa linha do corpo: "Revisado pelo `revisor-de-codigo`".
 
 ## Portas sem volta
 
