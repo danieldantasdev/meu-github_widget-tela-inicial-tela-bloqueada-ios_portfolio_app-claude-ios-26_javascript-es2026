@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.4] · ADRs e glossário do widget - 2026-12-21
+
+### Adicionado
+
+- ADR002 (símbolo de branch no lugar do logo do GitHub) e ADR003 (só a API pública do GitHub, sem token).
+- Termos Tela de Início, Tela Bloqueada, pequena, média, grande, consulta, carga e estado no glossário.
+
 ## [0.1.3] · Diagramas do widget - 2026-12-21
 
 ### Adicionado
