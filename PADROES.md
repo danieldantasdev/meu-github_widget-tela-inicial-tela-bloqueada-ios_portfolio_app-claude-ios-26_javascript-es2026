@@ -11,8 +11,12 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 
 ## Regras
 
-(preencher: as regras de código ou de texto deste repositório, uma por linha, por exemplo "Nenhum exemplo de código sem teste em `testes/`")
+- Nenhum token, senha ou chave no código: o widget usa só a API pública do GitHub.
+- O usuário fica na constante `USER`, no topo do `widget.js`.
+- Nenhuma marca registrada no widget: o símbolo é o genérico de branch, não o logo do GitHub.
+- O widget é "testado" no app Claude, nas famílias que a mudança toca; aqui só se confere sintaxe e texto.
+- `widget.js` e `widget.json` mudam juntos quando hosts ou atualizações mudam.
 
 ## Portas sem volta
 
-Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório (preencher; por exemplo: migração de dados, publicação de uma versão ou de um livro).
+Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório: publicar uma versão (tag e release).

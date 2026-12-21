@@ -10,4 +10,4 @@ As regras de código ou de texto ficam no [PADROES.md](PADROES.md) e os termos d
 
 ## Comandos
 
-(preencher: como compilar, testar e rodar)
+Não há compilação nem execução local: o `widget.js` usa funções do app Claude e só roda lá. Aqui valem apenas conferências de sintaxe e de texto. Mudança de comportamento do widget é feita e testada no app Claude, e depois o arquivo é atualizado aqui.

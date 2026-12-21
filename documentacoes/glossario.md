@@ -4,3 +4,8 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 
 | Termo | O que é | Evitar |
 | --- | --- | --- |
+| Widget | O widget do app Claude que este repositório guarda (`widget.js` e `widget.json`) | Aplicativo, app, extensão |
+| Planeta | Cada tipo de contribuição desenhado em órbita: pull requests, issues, commits e repositórios | Bolinha, ícone |
+| Sol | O círculo dourado central, com o símbolo de branch | Logo, logo do GitHub |
+| Contribuições | A soma de pull requests, issues e commits públicos do usuário | Atividade, estatísticas |
+| Órbita | O anel desenhado ao redor do sol, por onde um planeta se move | Trilha, círculo |

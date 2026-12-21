@@ -9,3 +9,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Estrutura inicial do repositório: README, CLAUDE.md, licença, guias de contribuição, conduta, segurança, suporte e governança, modelos de issue e de PR, e proteção local da `main`.
+- Termos widget, planeta, sol e contribuições no glossário; regras do widget no `PADROES.md`.
+
+### Alterado
+
+- README da raiz descreve o widget (o que mostra, como usar e limites); `codigos-fontes/README.md` descreve só os arquivos; `CLAUDE.md` e `PADROES.md` preenchidos.
