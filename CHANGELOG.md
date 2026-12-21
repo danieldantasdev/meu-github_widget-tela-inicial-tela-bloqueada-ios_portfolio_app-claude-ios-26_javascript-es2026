@@ -6,9 +6,12 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.1] · Prints do widget - 2026-12-21
+
 ### Adicionado
 
 - Prints do widget no README (Tela de Início no iPhone e Tela Bloqueada), em `documentacoes/imagens/`.
+- Print do widget extra largo no iPad no README.
 - Termos "extra grande" e "extra larga" no glossário.
 - Regra no `PADROES.md`: afirmação sobre o que o widget mostra é conferida contra o `widget.js`, por família.
 - Regra no `PADROES.md`: PR que afirma comportamento do widget ou usa termo do glossário passa pelo `revisor-de-codigo` antes de abrir e registra isso no corpo.
