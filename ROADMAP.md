@@ -4,16 +4,18 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.1.0 · Estrutura inicial: configuração do repositório, documentação e primeiras tarefas.
+- v0.1.1 · Prints do widget: prints do widget no README.
 
 ## Próximo
 
-- (definir)
+- v0.2.0 · Dados autenticados: privados, discussions e conquistas lidos de um `stats.json` público gerado por um GitHub Action (spec na tarefa #4).
 
 ## Depois
 
-- (definir)
+- Nada além disso por enquanto.
 
 ## Fora do escopo
 
-- (definir o que este projeto não pretende fazer)
+- Rodar o widget fora do app Claude (Node ou navegador).
+- Usar o logo do GitHub, que é marca registrada.
+- Guardar token ou senha no código.
